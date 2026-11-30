@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">ProofLoop — independent verification of AI agent outcomes</title>
+<desc id="desc">A visual flow showing task intent, independent before snapshot, agent execution with tamper-evident trace, after snapshot and evidence-based verdict.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080e1a"/><stop offset="1" stop-color="#121b30"/></linearGradient>
+ <linearGradient id="cyan" x2="1"><stop stop-color="#43dfc0"/><stop offset="1" stop-color="#4ca7ff"/></linearGradient>
+ <linearGradient id="violet" x2="1"><stop stop-color="#8277ff"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+ </defs>
+ <rect width="1200" height="520" rx="24" fill="url(#bg)"/>
+ <circle cx="590" cy="230" r="190" fill="#347fff" opacity=".08" filter="url(#glow)"/>
+ <g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <text x="58" y="58" fill="#8ea8ce" font-size="14" letter-spacing="4">PROOFLOOP / OUTCOME VERIFICATION PIPELINE</text>
+  <text x="58" y="104" fill="#f3f6ff" font-size="32" font-weight="700">Don't trust the success message. Verify the outcome.</text>
+  <text x="58" y="136" fill="#9aabc5" font-size="16">Independent evidence · Deterministic verdicts · Local-first by default</text>
+  <g stroke="#456080" stroke-width="2" fill="none" opacity=".9">
+   <path d="M226 285H268M445 285H487M664 285H706M883 285H925"/>
+   <path d="M258 278l10 7-10 7M477 278l10 7-10 7M696 278l10 7-10 7M915 278l10 7-10 7"/>
+  </g>
+  <g>
+   <rect x="58" y="190" width="168" height="190" rx="16" fill="#111e31" stroke="#42617f"/>
+   <circle cx="142" cy="236" r="24" fill="#1a3550"/><path d="M131 232h22M131 240h16M131 248h10" stroke="#72c9ff" stroke-width="2.5" stroke-linecap="round"/>
+   <text x="142" y="293" fill="#eaf2ff" font-size="18" font-weight="700" text-anchor="middle">TASK</text>
+   <text x="142" y="322" fill="#9aabc5" font-size="13" text-anchor="middle">What should</text><text x="142" y="341" fill="#9aabc5" font-size="13" text-anchor="middle">change?</text>
+   <rect x="268" y="190" width="177" height="190" rx="16" fill="#111e31" stroke="#3b8b83"/>
+   <circle cx="356" cy="236" r="24" fill="#153b3a"/><path d="M344 232h24v16h-24zM349 226h14" fill="none" stroke="#63e4c7" stroke-width="2"/>
+   <text x="356" y="293" fill="#eaf2ff" font-size="18" font-weight="700" text-anchor="middle">BEFORE</text>
+   <text x="356" y="322" fill="#9aabc5" font-size="13" text-anchor="middle">Read-only state</text><text x="356" y="341" fill="#9aabc5" font-size="13" text-anchor="middle">snapshot</text>
+   <rect x="487" y="190" width="177" height="190" rx="16" fill="#111e31" stroke="#5874b5"/>
+   <circle cx="575" cy="236" r="24" fill="#1d2e53"/><path d="M566 225l18 11-18 11z" fill="#8db8ff"/>
+   <text x="575" y="293" fill="#eaf2ff" font-size="18" font-weight="700" text-anchor="middle">AGENT RUNS</text>
+   <text x="575" y="322" fill="#9aabc5" font-size="13" text-anchor="middle">Tool calls recorded</text><text x="575" y="341" fill="#9aabc5" font-size="13" text-anchor="middle">in hash-chain trace</text>
+   <rect x="706" y="190" width="177" height="190" rx="16" fill="#111e31" stroke="#3b8b83"/>
+   <circle cx="794" cy="236" r="24" fill="#153b3a"/><path d="M782 228h24v16h-24zM787 224h14" fill="none" stroke="#63e4c7" stroke-width="2"/>
+   <text x="794" y="293" fill="#eaf2ff" font-size="18" font-weight="700" text-anchor="middle">AFTER</text>
+   <text x="794" y="322" fill="#9aabc5" font-size="13" text-anchor="middle">Snapshot + diff</text><text x="794" y="341" fill="#9aabc5" font-size="13" text-anchor="middle">real system state</text>
+   <rect x="925" y="190" width="217" height="190" rx="16" fill="#111e31" stroke="#8172c5"/>
+   <circle cx="1033" cy="236" r="24" fill="#2c2452"/><path d="M1022 236l8 8 15-18" fill="none" stroke="#c3a7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+   <text x="1033" y="293" fill="#eaf2ff" font-size="18" font-weight="700" text-anchor="middle">VERDICT</text>
+   <text x="1033" y="322" fill="#63e4c7" font-size="13" text-anchor="middle">VERIFIED</text><text x="1033" y="341" fill="#ff8f9b" font-size="13" text-anchor="middle">FAILED · INCONCLUSIVE</text>
+  </g>
+  <rect x="58" y="418" width="1084" height="58" rx="12" fill="#0c1626" stroke="#2c405e"/>
+  <text x="82" y="453" fill="#7f95b7" font-size="13" letter-spacing="2">THE CORE RULE</text>
+  <text x="270" y="453" fill="#e8f0ff" font-size="17" font-weight="600">The model may interpret the task. It never decides the verdict.</text>
+  <text x="58" y="502" fill="#7185a4" font-size="12">FASTAPI  /  SQLITE  /  STREAMLIT  /  OLLAMA OPTIONAL  /  237 TESTS PASSING</text>
+ </g>
+</svg>
