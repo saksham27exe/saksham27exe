@@ -1,91 +1,125 @@
-<!-- Profile README for https://github.com/saksham27exe -->
+<!-- Profile README | Saksham Singh -->
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Saksham Singh — Building intelligent systems" width="100%"/>
+<img src="assets/profile-banner.svg" alt="Saksham Singh — I build beyond the prompt" width="100%"/>
 
-### Software Engineer · GenAI + Backend
+### Software Engineer | GenAI × Backend
 
-I build **backend systems and AI-powered applications** with a focus on useful engineering, reliable APIs, and practical applications of LLMs.
+**I like turning complicated ideas into software people can actually use.**
 
-[LinkedIn](https://www.linkedin.com/in/sakshamsingh102/) · [GitHub](https://github.com/saksham27exe) · Noida, India
+[![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakshamsingh102/)
+[![GitHub](https://img.shields.io/badge/EXPLORE_MY_WORK-GitHub-161b22?style=flat-square&logo=github&logoColor=white)](https://github.com/saksham27exe)
+![Location](https://img.shields.io/badge/BASED_IN-Noida%2C_India-263449?style=flat-square)
 
 </div>
 
 ---
 
-## About
+## 01 / The person behind the commits
 
-- Building at the intersection of **backend engineering and Generative AI**.
-- Interested in production-minded AI: retrieval-augmented generation, agent workflows, evaluation, and verification.
-- Comfortable working across APIs, databases, application logic, and developer tooling.
-- Currently sharpening my Java backend engineering and building practical projects.
+I'm a Computer Science engineer interested in the space where **solid backend engineering meets practical AI**.
 
-## Tech stack
+I enjoy the full journey: understanding a problem, designing the API, working with data, integrating an AI capability, and making the result dependable.
+
+- **Backend:** APIs, application architecture, databases, and service integration.
+- **GenAI:** LLM applications, RAG pipelines, embeddings, and agent evaluation.
+- **Mindset:** Build locally where possible, keep systems understandable, and verify outcomes instead of trusting assumptions.
+
+Currently going deeper into **Java backend engineering** while continuing to build with Python and GenAI.
+
+## 02 / My engineering toolkit
 
 <div align="center">
-  <img src="assets/engineering-stack.svg" alt="Languages, backend, GenAI, data and developer tools" width="100%"/>
+  <img src="assets/engineering-stack.svg" alt="Engineering toolkit" width="100%"/>
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/LLMs_%26_RAG-6C5CE7?style=for-the-badge" alt="LLMs and RAG"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,fastapi,flask,react,postgres,mysql,mongodb,redis,docker,git,github,gcp&theme=dark" alt="Technology icons"/>
 </p>
 
-## Selected projects
+## 03 / Things I'm building
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/saksham27exe/ProofLoop">ProofLoop</a></h3>
-      <p>Independent outcome verification for AI agents. Checks whether an agent actually achieved a task using evidence and deterministic verdicts — not the agent's own success message.</p>
-      <sub>Python · FastAPI · SQLite · Streamlit · Ollama</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/saksham27exe/sandvis">SANDVIS</a></h3>
-      <p>A local-first device ecosystem connecting Android and Windows, with a privacy-focused companion app, remote controls, and device-to-device workflows.</p>
-      <sub>Kotlin · Android · Windows · Networking</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/saksham27exe/AlertX--Disaster-Management-App">AlertX</a></h3>
-      <p>A disaster-management application focused on helping users coordinate and access relevant information during emergencies.</p>
-      <sub>Application Development · Problem Solving</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/saksham27exe/Road-Guard">Road Guard</a></h3>
-      <p>A road-safety focused project exploring practical software solutions for safer journeys.</p>
-      <sub>Application Development</sub>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/saksham27exe/ProofLoop">◈ ProofLoop</a>
+
+**Can an AI agent prove it actually completed the task?**
+
+A verification layer that evaluates agent outcomes using evidence and deterministic verdicts — VERIFIED, FAILED, or INCONCLUSIVE — rather than trusting an agent's success message.
+
+Python · FastAPI · SQLite · Streamlit · Ollama
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/saksham27exe/sandvis">◈ SANDVIS</a>
+
+**Your devices should feel like one ecosystem.**
+
+A local-first Android + Windows concept exploring connected-device experiences, privacy-conscious communication, ambient information, and remote control workflows.
+
+Kotlin · Android · Windows · Networking
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/saksham27exe/AlertX--Disaster-Management-App">◈ AlertX</a>
+
+**Technology with a real-world purpose.**
+
+A disaster-management application concept focused on emergency information and coordination.
+
+Application Development · Problem Solving
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/saksham27exe/Road-Guard">◈ Road Guard</a>
+
+**A software project around safer roads.**
+
+Exploring how an application can support road-safety awareness and useful journey-related workflows.
+
+Application Development
+
+</td>
+</tr>
 </table>
 
-> I keep project documentation and implementation details in each repository. Check the linked READMEs for current scope and setup instructions.
+<div align="center">
 
-## GitHub at a glance
+[**Browse all repositories →**](https://github.com/saksham27exe?tab=repositories)
+
+</div>
+
+## 04 / GitHub activity
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=saksham27exe&show_icons=true&hide_border=true&bg_color=0B1220&title_color=64A8FF&text_color=C9D5E8&icon_color=55D6BE&rank_icon=github" alt="GitHub statistics"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saksham27exe&layout=compact&hide_border=true&bg_color=0B1220&title_color=64A8FF&text_color=C9D5E8" alt="Most used languages"/>
 </div>
-
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=saksham27exe&hide_border=true&background=0B1220&ring=64A8FF&fire=55D6BE&currStreakLabel=C9D5E8&sideLabels=9EACC4&dates=71819B&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
 </div>
+
+## 05 / Outside the terminal
+
+Curiosity doesn't stop at code. I'm drawn to **cosmology, big questions about the universe, philosophy, and poetry**. I also make time for badminton, cricket, and the occasional gaming session.
 
 ---
 
 <div align="center">
 
-**Always curious. Always building.**
+### Have an interesting problem? Let's build something.
 
-If you're working on backend systems, practical GenAI, or developer tools, let's connect.
+**Good software starts with curiosity. Great software earns trust.**
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakshamsingh102/)
+[![LinkedIn](https://img.shields.io/badge/CONNECT_WITH_ME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakshamsingh102/)
+
+<sub>Designed in dark mode · Built with curiosity · Updated as I build</sub>
 
 </div>
