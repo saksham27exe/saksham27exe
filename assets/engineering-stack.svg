@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="title">
+  <title id="title">Engineering toolkit: languages, backend, AI and data</title>
+  <rect width="1200" height="190" rx="18" fill="#0b1220"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="34" y="38" fill="#e7efff" font-size="17" font-weight="700" letter-spacing="2">ENGINEERING TOOLKIT</text>
+    <g fill="#9eacc4" font-size="12" letter-spacing="1.2">
+      <text x="35" y="72">LANGUAGES</text><text x="335" y="72">BACKEND</text><text x="635" y="72">GENAI</text><text x="935" y="72">DATA &amp; TOOLS</text>
+    </g>
+    <g fill="#15243a" stroke="#365274">
+      <rect x="34" y="86" width="260" height="66" rx="10"/><rect x="334" y="86" width="260" height="66" rx="10"/>
+      <rect x="634" y="86" width="260" height="66" rx="10"/><rect x="934" y="86" width="232" height="66" rx="10"/>
+    </g>
+    <g fill="#edf4ff" font-size="17" font-weight="600">
+      <text x="52" y="114">Python · Java</text><text x="52" y="137" fill="#9eacc4" font-size="13" font-weight="400">C++ · JavaScript · SQL</text>
+      <text x="352" y="114">FastAPI · REST</text><text x="352" y="137" fill="#9eacc4" font-size="13" font-weight="400">Flask · Node.js</text>
+      <text x="652" y="114">LLMs · RAG</text><text x="652" y="137" fill="#9eacc4" font-size="13" font-weight="400">LangChain · Embeddings</text>
+      <text x="952" y="114">PostgreSQL · Redis</text><text x="952" y="137" fill="#9eacc4" font-size="13" font-weight="400">ChromaDB · Docker · Git</text>
+    </g>
+  </g>
+</svg>
